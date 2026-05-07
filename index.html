@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<link rel="icon" type="image/x-icon" href="/favicon.ico" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Meteora Horse Riding | Authentic Horseback Tours in Greece</title>
+		<meta name="description" content="Experience the magic of Meteora on horseback. Sunset tours, morning rides with monastery visits, and private lessons. Book your unforgettable adventure today!" />
+		<meta property="og:title" content="Meteora Horse Riding | Authentic Horseback Tours" />
+		<meta property="og:description" content="Discover Meteora's breathtaking beauty on horseback with experienced guides and well-trained horses." />
+		<meta property="og:image" content="/og-image.png" />
+		<meta property="og:image:width" content="1200" />
+		<meta property="og:image:height" content="630" />
+		<meta property="og:image:type" content="image/png" />
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="twitter:image" content="/og-image.png" />
+		<style>
+			#runable-badge,
+			[data-runable-badge],
+			[class*="RunableBadge"],
+			[id*="runable"],
+			[class*="runable"] {
+				display: none !important;
+			}
+		</style>
+	</head>
+
+	<body>
+		<div id="root"></div>
+		<script type="module" src="/src/web/main.tsx"></script>
+		<script>
+			window.addEventListener('DOMContentLoaded', function() {
+				setInterval(() => {
+					document.querySelectorAll('[id*="runable"], [class*="runable"]').forEach(el => el.remove());
+				}, 500);
+			});
+		</script>
+	</body>
+</html>

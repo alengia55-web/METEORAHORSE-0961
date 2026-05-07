@@ -1,0 +1,10 @@
+/* Hide Runable badge */
+#runable-badge,
+[data-runable-badge],
+[class*="RunableBadge"],
+div[style*="position: fixed"][style*="z-index: 999"] {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
